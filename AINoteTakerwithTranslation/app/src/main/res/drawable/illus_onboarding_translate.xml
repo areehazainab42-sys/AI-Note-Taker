@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="240dp"
+    android:viewportWidth="300"
+    android:viewportHeight="240">
+
+    <!-- Soft glow halos -->
+    <path
+        android:pathData="M150,120 m-104,0 a104,104 0 1,0 208,0 a104,104 0 1,0 -208,0z"
+        android:fillColor="#EC4899"
+        android:fillAlpha="0.07" />
+    <path
+        android:pathData="M150,120 m-78,0 a78,78 0 1,0 156,0 a78,78 0 1,0 -156,0z"
+        android:fillColor="#7C3AED"
+        android:fillAlpha="0.08" />
+
+    <!-- Left chat bubble (received) -->
+    <path
+        android:pathData="M58,72 L150,72 Q162,72 162,84 L162,124 Q162,136 150,136 L86,136 L72,150 L74,136 L70,136 Q58,136 58,124 L58,84 Q58,72 70,72 Z"
+        android:fillColor="#21262D"
+        android:strokeColor="#30363D"
+        android:strokeWidth="1" />
+
+    <!-- Lang tag EN -->
+    <path
+        android:pathData="M70,82 L92,82 Q95,82 95,85 L95,93 Q95,96 92,96 L70,96 Q67,96 67,93 L67,85 Q67,82 70,82 Z"
+        android:fillColor="#3B82F6"
+        android:fillAlpha="0.25" />
+
+    <!-- Body lines (received) -->
+    <path
+        android:pathData="M70,108 L150,108"
+        android:strokeColor="#E6EDF3"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M70,120 L130,120"
+        android:strokeColor="#8B949E"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Right chat bubble (sent / translated) -->
+    <path
+        android:pathData="M150,148 L242,148 Q254,148 254,160 L254,200 Q254,212 242,212 L162,212 L148,224 L156,212 L150,212 Q138,212 138,200 L138,160 Q138,148 150,148 Z"
+        android:fillColor="#7C3AED" />
+    <path
+        android:pathData="M150,148 L242,148 Q254,148 254,160 L254,180 L138,180 L138,160 Q138,148 150,148 Z"
+        android:fillColor="#3B82F6"
+        android:fillAlpha="0.55" />
+
+    <!-- Lang tag ES -->
+    <path
+        android:pathData="M150,158 L172,158 Q175,158 175,161 L175,169 Q175,172 172,172 L150,172 Q147,172 147,169 L147,161 Q147,158 150,158 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4" />
+
+    <!-- Body lines (sent) -->
+    <path
+        android:pathData="M150,184 L240,184"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M150,196 L220,196"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Translate badge (between bubbles) -->
+    <path
+        android:pathData="M150,118 m-18,0 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0z"
+        android:fillColor="#0D1117"
+        android:strokeColor="#7C3AED"
+        android:strokeWidth="2" />
+
+    <!-- Up arrow -->
+    <path
+        android:pathData="M144,124 L144,114 L141,117 M144,114 L147,117"
+        android:strokeColor="#7C3AED"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Down arrow -->
+    <path
+        android:pathData="M156,114 L156,124 L153,121 M156,124 L159,121"
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Floating dots -->
+    <path
+        android:pathData="M44,160 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0z"
+        android:fillColor="#06B6D4" />
+    <path
+        android:pathData="M260,80 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0z"
+        android:fillColor="#EC4899" />
+    <path
+        android:pathData="M48,52 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0z"
+        android:fillColor="#10B981" />
+</vector>

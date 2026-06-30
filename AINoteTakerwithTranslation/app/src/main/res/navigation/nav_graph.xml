@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.ainotetakerwithtranslation.ui.dashboard.DashboardFragment"
+        android:label="My Recordings"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_recording"
+            app:destination="@id/recordingFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_detail"
+            app:destination="@id/detailFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_progress"
+            app:destination="@id/transcriptionProgressFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recordingFragment"
+        android:name="com.example.ainotetakerwithtranslation.ui.recording.RecordingFragment"
+        android:label="Record Note"
+        tools:layout="@layout/fragment_recording">
+        <action
+            android:id="@+id/action_recording_to_dashboard"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/dashboardFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_recording_to_progress"
+            app:destination="@id/transcriptionProgressFragment"
+            app:popUpTo="@id/dashboardFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/transcriptionProgressFragment"
+        android:name="com.example.ainotetakerwithtranslation.ui.progress.TranscriptionProgressFragment"
+        android:label="Transcribing"
+        tools:layout="@layout/fragment_transcription_progress">
+        <argument
+            android:name="recordingId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_progress_to_detail"
+            app:destination="@id/detailFragment"
+            app:popUpTo="@id/dashboardFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.ainotetakerwithtranslation.ui.detail.DetailFragment"
+        android:label="Note Details"
+        tools:layout="@layout/fragment_detail">
+        <argument
+            android:name="recordingId"
+            app:argType="long" />
+    </fragment>
+</navigation>

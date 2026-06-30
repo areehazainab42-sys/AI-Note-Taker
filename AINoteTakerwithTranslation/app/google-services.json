@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "122490747342",
+    "project_id": "ai-note-taker-translation",
+    "storage_bucket": "ai-note-taker-translation.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122490747342:android:f765616317bc99e499939f",
+        "android_client_info": {
+          "package_name": "com.example.ainotetakerwithtranslation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8SiwoLqFhTMraFVJ0-ITbr4pfUTVgGI4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

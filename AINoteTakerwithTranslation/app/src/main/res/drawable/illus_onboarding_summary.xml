@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="240dp"
+    android:viewportWidth="300"
+    android:viewportHeight="240">
+
+    <!-- Soft glow halo -->
+    <path
+        android:pathData="M150,120 m-104,0 a104,104 0 1,0 208,0 a104,104 0 1,0 -208,0z"
+        android:fillColor="#06B6D4"
+        android:fillAlpha="0.08" />
+    <path
+        android:pathData="M150,120 m-78,0 a78,78 0 1,0 156,0 a78,78 0 1,0 -156,0z"
+        android:fillColor="#3B82F6"
+        android:fillAlpha="0.08" />
+
+    <!-- Back card (offset) -->
+    <path
+        android:pathData="M118,52 L218,52 Q230,52 230,64 L230,184 Q230,196 218,196 L118,196 Q106,196 106,184 L106,64 Q106,52 118,52 Z"
+        android:fillColor="#161B22"
+        android:strokeColor="#30363D"
+        android:strokeWidth="1" />
+
+    <!-- Front card body -->
+    <path
+        android:pathData="M82,40 L182,40 Q194,40 194,52 L194,200 Q194,212 182,212 L82,212 Q70,212 70,200 L70,52 Q70,40 82,40 Z"
+        android:fillColor="#21262D"
+        android:strokeColor="#30363D"
+        android:strokeWidth="1" />
+
+    <!-- Card top accent bar -->
+    <path
+        android:pathData="M70,52 L70,72 L194,72 L194,52 Q194,40 182,40 L82,40 Q70,40 70,52 Z"
+        android:fillColor="#7C3AED" />
+    <path
+        android:pathData="M132,40 L182,40 Q194,40 194,52 L194,72 L132,72 Z"
+        android:fillColor="#3B82F6"
+        android:fillAlpha="0.6" />
+
+    <!-- Title pill -->
+    <path
+        android:pathData="M84,58 L120,58 Q123,58 123,61 L123,65 Q123,68 120,68 L84,68 Q81,68 81,65 L81,61 Q81,58 84,58 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9" />
+
+    <!-- AI Spark icon -->
+    <path
+        android:pathData="M178,56 L181,61 L186,64 L181,67 L178,72 L175,67 L170,64 L175,61 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Body lines -->
+    <path
+        android:pathData="M86,90 L178,90"
+        android:strokeColor="#8B949E"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M86,104 L160,104"
+        android:strokeColor="#8B949E"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Bullet 1 -->
+    <path
+        android:pathData="M90,126 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0z"
+        android:fillColor="#7C3AED" />
+    <path
+        android:pathData="M102,126 L172,126"
+        android:strokeColor="#E6EDF3"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Bullet 2 -->
+    <path
+        android:pathData="M90,144 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0z"
+        android:fillColor="#3B82F6" />
+    <path
+        android:pathData="M102,144 L168,144"
+        android:strokeColor="#E6EDF3"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Bullet 3 -->
+    <path
+        android:pathData="M90,162 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0z"
+        android:fillColor="#06B6D4" />
+    <path
+        android:pathData="M102,162 L156,162"
+        android:strokeColor="#E6EDF3"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Footer line -->
+    <path
+        android:pathData="M86,184 L140,184"
+        android:strokeColor="#8B949E"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- AI badge bubble -->
+    <path
+        android:pathData="M232,108 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0z"
+        android:fillColor="#7C3AED" />
+    <path
+        android:pathData="M232,108 m-26,0 a26,26 0 1,0 52,0 a26,26 0 0,1 -26,-26 z"
+        android:fillColor="#3B82F6"
+        android:fillAlpha="0.55" />
+
+    <!-- Sparkle inside badge -->
+    <path
+        android:pathData="M232,96 L235,104 L243,108 L235,112 L232,120 L229,112 L221,108 L229,104 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Floating dots -->
+    <path
+        android:pathData="M44,184 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0z"
+        android:fillColor="#EC4899" />
+    <path
+        android:pathData="M250,180 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0z"
+        android:fillColor="#10B981" />
+    <path
+        android:pathData="M40,68 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0z"
+        android:fillColor="#06B6D4" />
+</vector>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="240dp"
+    android:viewportWidth="300"
+    android:viewportHeight="240">
+
+    <!-- Soft glow halo (faint) -->
+    <path
+        android:pathData="M150,120 m-104,0 a104,104 0 1,0 208,0 a104,104 0 1,0 -208,0z"
+        android:fillColor="#7C3AED"
+        android:fillAlpha="0.10" />
+
+    <!-- Inner halo -->
+    <path
+        android:pathData="M150,120 m-78,0 a78,78 0 1,0 156,0 a78,78 0 1,0 -156,0z"
+        android:fillColor="#3B82F6"
+        android:fillAlpha="0.08" />
+
+    <!-- Outer ring -->
+    <path
+        android:pathData="M150,120 m-86,0 a86,86 0 1,0 172,0 a86,86 0 1,0 -172,0z"
+        android:strokeColor="#3B82F6"
+        android:strokeAlpha="0.25"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000" />
+
+    <!-- Sound wave arcs left -->
+    <path
+        android:pathData="M55,90 Q35,120 55,150"
+        android:strokeColor="#3B82F6"
+        android:strokeAlpha="0.5"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M75,75 Q50,120 75,165"
+        android:strokeColor="#7C3AED"
+        android:strokeAlpha="0.7"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Sound wave arcs right -->
+    <path
+        android:pathData="M245,90 Q265,120 245,150"
+        android:strokeColor="#3B82F6"
+        android:strokeAlpha="0.5"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M225,75 Q250,120 225,165"
+        android:strokeColor="#7C3AED"
+        android:strokeAlpha="0.7"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Microphone body (pill) -->
+    <path
+        android:pathData="M150,60 m-22,0 a22,22 0 1,0 44,0 v40 a22,22 0 1,0 -44,0z"
+        android:fillColor="#7C3AED" />
+    <path
+        android:pathData="M150,60 m-22,0 a22,22 0 1,0 44,0 v20 h-44z"
+        android:fillColor="#3B82F6"
+        android:fillAlpha="0.5" />
+
+    <!-- Mic stand arc -->
+    <path
+        android:pathData="M118,108 Q118,150 150,150 Q182,150 182,108"
+        android:strokeColor="#E6EDF3"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Mic stand pole -->
+    <path
+        android:pathData="M150,150 L150,170"
+        android:strokeColor="#E6EDF3"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Mic stand base -->
+    <path
+        android:pathData="M132,170 L168,170"
+        android:strokeColor="#E6EDF3"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Recording dot -->
+    <path
+        android:pathData="M150,82 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9" />
+
+    <!-- Floating accent dots -->
+    <path
+        android:pathData="M44,196 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0z"
+        android:fillColor="#EC4899" />
+    <path
+        android:pathData="M256,42 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0z"
+        android:fillColor="#06B6D4" />
+    <path
+        android:pathData="M40,52 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0z"
+        android:fillColor="#7C3AED" />
+</vector>

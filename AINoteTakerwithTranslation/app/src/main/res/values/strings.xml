@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Note Taker with Translation</string>
+    <string name="dashboard_greeting">Welcome back</string>
+    <string name="dashboard_title">AI Study Notes</string>
+    <string name="dashboard_subtitle">Record or upload content to create smart notes</string>
+    <string name="action_record_audio">Record\nAudio</string>
+    <string name="action_upload_audio">Upload\nAudio</string>
+    <string name="action_upload_video">Upload\nVideo</string>
+    <string name="recent_notes">Recent Notes</string>
+    <string name="see_all">See all</string>
+    <string name="empty_notes_title">No notes yet</string>
+    <string name="empty_notes_message">Start by recording or uploading an audio/video file</string>
+    <string name="transcript_badge_template">Original: %1$s</string>
+    <string name="transcript_badge_confidence_template">Original: %1$s (%2$d%%)</string>
+    <string name="summary_generate_button">Generate Summary</string>
+    <string name="summary_header">AI Summary</string>
+    <string name="original_summary_header">Original Summary</string>
+    <string name="original_transcript_header">Original Transcript</string>
+    <string name="translate_header">Translate Transcript</string>
+    <string name="translate_transcript_header">Translate Transcript</string>
+    <string name="translate_summary_header">Translate Summary</string>
+    <string name="translate_button">Translate Now</string>
+    <string name="translation_result_header">Translation</string>
+    <string name="translated_transcript_header">Translated Transcript</string>
+    <string name="translated_summary_header">Translated Summary</string>
+    <string name="translated_header_with_language">%1$s (%2$s)</string>
+    <string name="translating_with_ai">Translating ...</string>
+    <string name="see_more">See more</string>
+    <string name="see_less">See less</string>
+    <string name="chat_empty_title">Ask about your transcript</string>
+    <string name="chat_empty_message">Ask questions, clarify concepts, or prepare for exams</string>
+    <string name="chat_hint">Ask about the transcript…</string>
+    <string name="chat_prompt_exam">Create exam questions</string>
+    <string name="chat_prompt_simple">Explain in simple words</string>
+    <string name="chat_prompt_actions">What are the action items?</string>
+    <string name="record_screen_title">Recording</string>
+    <string name="record_hint_private">Audio is saved privately on your device</string>
+    <string name="record_status_idle">Tap the button to start</string>
+    <string name="record_status_recording">Recording...</string>
+    <string name="record_status_processing">Processing...</string>
+    <string name="microphone_permission_required">Microphone permission is required to record</string>
+    <string name="failed_to_initialize_recorder">Failed to initialize audio recorder</string>
+    <string name="share_note">Share Note</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="note_content_clipboard_label">Note content</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_title_record">Record or Upload</string>
+    <string name="onboarding_desc_record">Capture lectures, meetings, or ideas by recording live audio or uploading audio and video files.</string>
+    <string name="onboarding_title_summary">Smart Transcript &amp; Summary</string>
+    <string name="onboarding_desc_summary">Automatically convert speech to text and get clear, structured summaries in seconds.</string>
+    <string name="onboarding_title_translate_chat">Translate &amp; Ask</string>
+    <string name="onboarding_desc_translate_chat">Translate transcript and summary instantly, then ask questions to learn faster.</string>
+
+    <!-- Supported Languages (Whisper multilingual) -->
+    <string-array name="languages_display">
+        <item>English</item>
+        <item>Spanish</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Italian</item>
+        <item>Portuguese</item>
+        <item>Dutch</item>
+        <item>Russian</item>
+        <item>Chinese</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+        <item>Arabic</item>
+        <item>Hindi</item>
+        <item>Turkish</item>
+        <item>Polish</item>
+        <item>Ukrainian</item>
+        <item>Swedish</item>
+        <item>Indonesian</item>
+        <item>Thai</item>
+        <item>Vietnamese</item>
+        <item>Urdu</item>
+    </string-array>
+
+    <!-- Language codes matching display names (ISO 639-1) -->
+    <string-array name="languages_code">
+        <item>en</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>de</item>
+        <item>it</item>
+        <item>pt</item>
+        <item>nl</item>
+        <item>ru</item>
+        <item>zh</item>
+        <item>ja</item>
+        <item>ko</item>
+        <item>ar</item>
+        <item>hi</item>
+        <item>tr</item>
+        <item>pl</item>
+        <item>uk</item>
+        <item>sv</item>
+        <item>id</item>
+        <item>th</item>
+        <item>vi</item>
+        <item>ur</item>
+    </string-array>
+</resources>
